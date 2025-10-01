@@ -1,0 +1,1 @@
+g++ -g implement/*.cpp -I header -o main.exe
